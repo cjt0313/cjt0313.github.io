@@ -1,0 +1,53 @@
+---
+---
+
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+@use "themes";
+@use "layout";
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+:root {
+  --global-bg-color: #faf8f2;
+  --global-card-bg-color: #fffdf8;
+  --global-text-color: #222e30;
+  --global-text-color-light: #536360;
+  --global-theme-color: #205e59;
+  --global-hover-color: #124b48;
+  --global-highlight-color: #205e59;
+  --global-divider-color: #c7cfca;
+  --global-footer-bg-color: #233331;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #172222;
+  --global-card-bg-color: #203030;
+  --global-text-color: #eeeae1;
+  --global-text-color-light: #b6c4bf;
+  --global-theme-color: #91c9bc;
+  --global-hover-color: #b1e4d7;
+  --global-highlight-color: #91c9bc;
+  --global-divider-color: #405453;
+}
+
+.post-header h1,
+.post h2,
+.post h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.post h2 {
+  border-top: 1px solid var(--global-divider-color);
+  margin-top: 2rem;
+  padding-top: 1rem;
+}

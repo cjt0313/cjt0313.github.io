@@ -1,34 +1,42 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
+subtitle: 蔡今天 · Robotics and manipulation
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  image: jintian-cai.jpg
+  image_circular: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I study how robots can use physical knowledge to manipulate objects. I am a Ph.D. student in computer science at Shanghai Jiao Tong University and the [Shanghai Innovation Institute](https://www.sii.edu.cn/), advised by [Prof. Panpan Cai](https://cindycia.github.io/). Before starting my Ph.D., I worked on autonomous driving at Horizon Robotics.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+[Email](mailto:jintian.cai@sjtu.edu.cn) · [GitHub](https://github.com/cjt0313) · [Google Scholar](https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}) · [RoPL profile](https://www.ropl.ai/author/jintian-cai/)
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+## News
+
+- **Dec 05, 2026** — We released [RoboEden](https://www.ropl.ai/RoboEden/). Explore the robot demos or browse the [code](https://github.com/RoboticSJTU/RoboEden).
+- **Apr 28, 2026** — [RoPL announced its RSS papers](https://www.ropl.ai/post/26-04-28-rss-acceptance/), including our paper _Mimic Intent, Not Just Trajectories_.
+- **Sep 12, 2025** — [Boba Bot went from the lab to the café](https://www.ropl.ai/post/25-09-12-bobabot/) for a public demonstration of the lab’s UniDomain research.
+
+## Featured research
+
+### RoboEden
+
+<figure>
+  <video width="480" style="max-width: 100%; height: auto" autoplay muted loop playsinline controls aria-label="RoboEden robot tidying a workstation">
+    <source src="{{ '/assets/img/publication_preview/roboeden.mp4' | relative_url }}" type="video/mp4">
+    <a href="{{ '/assets/img/publication_preview/roboeden.mp4' | relative_url }}">Watch the RoboEden demo</a>.
+  </video>
+  <figcaption>A RoboEden robot tidies a workstation after practice.</figcaption>
+</figure>
+
+**TL;DR:** RoboEden reconstructs a target scene from passive observations and runs graph-scheduled, self-tasked offline practice to learn reusable, geometry-conditioned robot skills without demonstrations or physical trials.
+
+[Project and robot demos](https://www.ropl.ai/RoboEden/) · [Code](https://github.com/RoboticSJTU/RoboEden) · [Publications]({{ '/publications/' | relative_url }})
+
+## Education
+
+- **2025–present · Ph.D. in Computer Science** — Shanghai Jiao Tong University and Shanghai Innovation Institute
+- **2020–2021 · M.A. in Statistics** — Department of Mathematics and Statistics, Boston University
+- **2015–2019 · Honours B.Sc.** — University of Toronto
